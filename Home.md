@@ -12,7 +12,7 @@ Server Mechanic is a tool to apply change scripts to your servers in a reliable 
 
 ## Index
 * [Project Source Repository](https://github.com/server-mechanic/mechanic)
-* [Project Package Repository](https://github.com/server-mechanic/packags)
+* [Project Package Repository](https://github.com/server-mechanic/packages)
 * [Installation](https://github.com/server-mechanic/mechanic/blob/master/doc/INSTALLATION.md)
 * [How it Works](https://github.com/server-mechanic/mechanic/blob/master/doc/HOWITWORKS.md)
 * [History](https://github.com/server-mechanic/mechanic/blob/master/doc/HISTORY.md)
